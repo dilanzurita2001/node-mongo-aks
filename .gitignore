@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+**/.env
+**/.env.*   # (deja fuera .env.example si lo creas)
+
+# Node
+**/node_modules/
+**/dist/
+
+# Docker volumes local (no aplica siempre, pero por si acaso)
+mongo_data/
+
+# Terraform (por si luego agregas)
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
